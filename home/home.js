@@ -1,4 +1,4 @@
-import { sea } from './sea.js';
+import { sea } from './sea.js?v=2';
 
 const $ = id => document.getElementById(id);
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
