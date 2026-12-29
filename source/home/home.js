@@ -13,6 +13,7 @@ const ok = sea($('sea'), {
     const down = scrollY / (innerHeight * .85), up = contact.getBoundingClientRect().top / (innerHeight * .8);
     return Math.max(0, Math.min(1, down, up));
   },
+  dive: () => { const from = innerHeight * .85, to = contact.offsetTop - innerHeight * .5; return Math.max(0, Math.min(1, (scrollY - from) / (to - from))); },
   onBuoy: b => {
     buoy.classList.toggle('on', b.shown);
     if (!b.shown) return;

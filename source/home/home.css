@@ -1,5 +1,5 @@
 /* Colours and type come from Dheu. */
-:root { --ink: #1a1d24; --deep: #0d0f13; --paper: #fff6e8; --soft: #c9c3b9; --sun: #ff8a3d; --sea: #6fd6c4; --rule: rgba(255, 246, 232, .18); --page: min(1160px, 100vw - 48px); }
+:root { --ink: #1a1d24; --deep: #0a1119; --paper: #fff6e8; --soft: #c9c3b9; --sun: #ff8a3d; --sea: #6fd6c4; --rule: rgba(255, 246, 232, .18); --page: min(1160px, 100vw - 48px); }
 * { box-sizing: border-box; margin: 0; }
 html { background: var(--deep); color: var(--paper); font: 500 18px/1.6 "Avenir Next", "Nunito Sans", "Segoe UI", sans-serif; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
@@ -15,6 +15,7 @@ p { text-wrap: pretty; }
 #sea { position: fixed; inset: 0; width: 100%; height: 100%; }
 .no-sea #sea, .no-sea #buoy { display: none; }
 .no-sea .hero, .no-sea #contact { background: radial-gradient(70% 30% at 50% 62%, #d0573c, transparent), linear-gradient(#10131a, #2a2430 60%, #12343a 64%, var(--deep)); }
+.no-sea body { background: linear-gradient(#0c2026 100vh, #0a1119 55%, #0c2026); }
 main, .nav { position: relative; z-index: 1; }
 
 .nav { position: absolute; inset: 0 0 auto; display: flex; justify-content: space-between; gap: 24px; width: var(--page); margin: auto; padding: 26px 0; font-size: 1rem; font-weight: 600; }
